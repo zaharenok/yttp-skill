@@ -22,18 +22,18 @@ Paste the [setup prompt](https://yttp.io/#connect) into your coding agent, or ru
 **Codex**
 
 ```sh
-npx --yes --prefer-online https://yttp.io/yttp-skill.tgz codex
+npx --yes --prefer-online github:zaharenok/yttp-skill#main codex
 codex mcp add yttp --url https://api.yttp.io/mcp
 ```
 
 **Claude Code**
 
 ```sh
-npx --yes --prefer-online https://yttp.io/yttp-skill.tgz claude
+npx --yes --prefer-online github:zaharenok/yttp-skill#main claude
 claude mcp add --scope user --transport http yttp https://api.yttp.io/mcp
 ```
 
-Open a new session. The npm URL serves the package from the latest YTTP site deployment. If the installer finds a different `yttp/SKILL.md`, move that file aside before rerunning the command.
+Open a new session. npm installs the skill from the current commit on `main`. If the installer finds a different `yttp/SKILL.md`, move that file aside before rerunning the command.
 
 ## Try it
 
