@@ -6,7 +6,7 @@
 
 **Give Codex and Claude Code a short playbook for working with YouTube captions via [YTTP](https://yttp.io/).**
 
-[Install](#install) · [Try it](#try-it) · [What the skill does](#what-the-skill-does) · [Compatibility](#compatibility)
+[Ask your agent](#ask-your-agent) · [Install](#install) · [Try it](#try-it) · [What the skill does](#what-the-skill-does) · [Compatibility](#compatibility)
 
 **English** · [Русский](README.ru.md)
 
@@ -15,9 +15,15 @@
 
 </div>
 
+## Ask your agent
+
+Paste this into Codex or Claude Code:
+
+> Install the YTTP skill from https://github.com/zaharenok/yttp-skill using the command for this client. Then add `https://api.yttp.io/mcp` as the user-level MCP server `yttp` and tell me when to reopen the session.
+
 ## Install
 
-Paste the [setup prompt](https://yttp.io/#connect) into your coding agent, or run the two commands for your client.
+Run both commands for your client to install the skill and connect MCP.
 
 **Codex**
 
@@ -34,6 +40,16 @@ claude mcp add --scope user --transport http yttp https://api.yttp.io/mcp
 ```
 
 Open a new session. npm installs the skill from the current commit on `main`. If the installer finds a different `yttp/SKILL.md`, move that file aside before rerunning the command.
+
+### Install from a local checkout
+
+```sh
+git clone https://github.com/zaharenok/yttp-skill.git
+cd yttp-skill
+node install.js codex   # Use claude for Claude Code
+```
+
+Then run the MCP command for your client shown above.
 
 ## Try it
 
