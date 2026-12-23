@@ -4,7 +4,7 @@
 
 # yttp-skill
 
-**Give Codex and Claude Code a short playbook for working with YouTube captions via [YTTP](https://yttp.io/).**
+**[YouTube Transcript Processor (YTTP)](https://yttp.io/) gives coding agents a short playbook for working with YouTube captions.**
 
 [Ask your agent](#ask-your-agent) · [Install](#install) · [Try it](#try-it) · [What the skill does](#what-the-skill-does) · [Compatibility](#compatibility)
 
@@ -17,9 +17,9 @@
 
 ## Ask your agent
 
-Paste this into Codex or Claude Code:
+Paste this into your coding agent:
 
-> Install the YTTP skill from https://github.com/zaharenok/yttp-skill using the command for this client. Then add `https://api.yttp.io/mcp` as the user-level MCP server `yttp` and tell me when to reopen the session.
+> Install the YTTP skill from https://github.com/zaharenok/yttp-skill. Use the installer for this agent if available, or copy `SKILL.md` into its personal skills directory. Connect `https://api.yttp.io/mcp` as the MCP server `yttp`.
 
 ## Install
 
@@ -70,9 +70,11 @@ The [skill](SKILL.md) helps the agent select a tool, reuse results, and verify q
 
 ## Compatibility
 
-| Client | Personal skill path |
-| --- | --- |
-| Codex | `~/.agents/skills/yttp/SKILL.md` |
-| Claude Code | `~/.claude/skills/yttp/SKILL.md` or `$CLAUDE_CONFIG_DIR/skills/yttp/SKILL.md` |
+| Agent | Skill setup | MCP setup |
+| --- | --- | --- |
+| Codex | npm installer or copy to `~/.agents/skills/yttp/SKILL.md` | `codex mcp add` |
+| Claude Code | npm installer or copy to `~/.claude/skills/yttp/SKILL.md` (or under `$CLAUDE_CONFIG_DIR`) | `claude mcp add` |
+| Other agents with Agent Skills and Streamable HTTP MCP | Copy [SKILL.md](SKILL.md) to `yttp/SKILL.md` inside the agent’s documented skills directory | Register `https://api.yttp.io/mcp` in the agent’s MCP settings |
+| Agents with Streamable HTTP MCP | Use MCP tools directly | Register the same endpoint in the agent’s MCP settings |
 
-You can also copy [SKILL.md](SKILL.md) manually into the corresponding path and connect the Streamable HTTP MCP endpoint at `https://api.yttp.io/mcp`.
+The npm installer has been tested with Codex and Claude Code. For other agents, follow the client’s documentation for skill discovery and remote MCP.
