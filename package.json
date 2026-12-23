@@ -1,0 +1,19 @@
+{
+  "name": "yttp-skill",
+  "version": "1.0.0",
+  "description": "Install the YTTP skill for Codex or Claude Code",
+  "type": "module",
+  "bin": {
+    "yttp-skill": "./install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install.js"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaharenok/yttp-skill.git"
+  },
+  "homepage": "https://yttp.io/#connect"
+}

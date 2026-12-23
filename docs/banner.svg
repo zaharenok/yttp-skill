@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-labelledby="title">
+  <title id="title">YTTP Skill — YouTube captions for coding agents</title>
+  <rect width="880" height="230" rx="20" fill="#141414"/>
+  <rect x="34" y="46" width="8" height="138" rx="4" fill="#a5c922"/>
+  <text x="66" y="112" font-family="system-ui,sans-serif" font-size="56" font-weight="750" fill="#f3f5ec">YTTP Skill</text>
+  <text x="69" y="158" font-family="system-ui,sans-serif" font-size="23" fill="#c1df60">YouTube captions for coding agents</text>
+  <rect x="680" y="63" width="136" height="104" rx="24" fill="#a5c922"/>
+  <path d="M732 88v54l48-27z" fill="#141414"/>
+</svg>
